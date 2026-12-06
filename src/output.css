@@ -8,6 +8,7 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
     --container-7xl: 80rem;
@@ -172,6 +173,12 @@
   .mx-auto {
     margin-inline: auto;
   }
+  .-mt-12 {
+    margin-top: calc(var(--spacing) * -12);
+  }
+  .-mt-18 {
+    margin-top: calc(var(--spacing) * -18);
+  }
   .ml-4 {
     margin-left: calc(var(--spacing) * 4);
   }
@@ -193,8 +200,20 @@
   .h-13 {
     height: calc(var(--spacing) * 13);
   }
+  .h-57 {
+    height: calc(var(--spacing) * 57);
+  }
   .h-60 {
     height: calc(var(--spacing) * 60);
+  }
+  .h-92 {
+    height: calc(var(--spacing) * 92);
+  }
+  .h-110 {
+    height: calc(var(--spacing) * 110);
+  }
+  .h-150 {
+    height: calc(var(--spacing) * 150);
   }
   .h-full {
     height: 100%;
@@ -214,6 +233,9 @@
   .w-10 {
     width: calc(var(--spacing) * 10);
   }
+  .w-18 {
+    width: calc(var(--spacing) * 18);
+  }
   .w-28 {
     width: calc(var(--spacing) * 28);
   }
@@ -225,6 +247,12 @@
   }
   .w-39\.5 {
     width: calc(var(--spacing) * 39.5);
+  }
+  .w-68 {
+    width: calc(var(--spacing) * 68);
+  }
+  .w-72 {
+    width: calc(var(--spacing) * 72);
   }
   .w-100 {
     width: calc(var(--spacing) * 100);
@@ -304,6 +332,12 @@
   .rounded-full {
     border-radius: calc(infinity * 1px);
   }
+  .rounded-tl-\[20px\] {
+    border-top-left-radius: 20px;
+  }
+  .rounded-br-\[20px\] {
+    border-bottom-right-radius: 20px;
+  }
   .border {
     border-style: var(--tw-border-style);
     border-width: 1px;
@@ -320,11 +354,29 @@
   .bg-\[\#113001\] {
     background-color: #113001;
   }
+  .bg-\[\#C8CACF\] {
+    background-color: #C8CACF;
+  }
   .bg-\[\#FE9900\] {
     background-color: #FE9900;
   }
+  .bg-white {
+    background-color: var(--color-white);
+  }
   .object-cover {
     object-fit: cover;
+  }
+  .p-2 {
+    padding: calc(var(--spacing) * 2);
+  }
+  .p-3 {
+    padding: calc(var(--spacing) * 3);
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
   }
   .py-2 {
     padding-block: calc(var(--spacing) * 2);
@@ -341,11 +393,17 @@
   .pt-2\.5 {
     padding-top: calc(var(--spacing) * 2.5);
   }
+  .pt-3 {
+    padding-top: calc(var(--spacing) * 3);
+  }
   .pt-5 {
     padding-top: calc(var(--spacing) * 5);
   }
   .pt-15 {
     padding-top: calc(var(--spacing) * 15);
+  }
+  .pt-20 {
+    padding-top: calc(var(--spacing) * 20);
   }
   .pt-40 {
     padding-top: calc(var(--spacing) * 40);
@@ -365,14 +423,29 @@
   .pl-1\.5 {
     padding-left: calc(var(--spacing) * 1.5);
   }
+  .pl-2 {
+    padding-left: calc(var(--spacing) * 2);
+  }
   .pl-4 {
     padding-left: calc(var(--spacing) * 4);
+  }
+  .pl-49 {
+    padding-left: calc(var(--spacing) * 49);
+  }
+  .text-center {
+    text-align: center;
   }
   .font-Nunito {
     font-family: var(--font-Nunito);
   }
   .font-\[inter\] {
     font-family: inter;
+  }
+  .font-\[nunito\] {
+    font-family: nunito;
+  }
+  .text-\[10px\] {
+    font-size: 10px;
   }
   .text-\[12px\] {
     font-size: 12px;
@@ -383,6 +456,9 @@
   .text-\[15px\] {
     font-size: 15px;
   }
+  .text-\[16px\] {
+    font-size: 16px;
+  }
   .text-\[18px\] {
     font-size: 18px;
   }
@@ -391,6 +467,9 @@
   }
   .text-\[32px\] {
     font-size: 32px;
+  }
+  .text-\[48px\] {
+    font-size: 48px;
   }
   .text-\[70px\] {
     font-size: 70px;
@@ -417,11 +496,26 @@
   .text-\[\#80B500\] {
     color: #80B500;
   }
+  .text-\[\#283C54\] {
+    color: #283C54;
+  }
+  .text-\[\#232323\] {
+    color: #232323;
+  }
+  .text-\[\#E0E2EB\] {
+    color: #E0E2EB;
+  }
+  .text-\[\#FFC107\] {
+    color: #FFC107;
+  }
   .text-\[\#FFFFFF\] {
     color: #FFFFFF;
   }
   .text-\[white\] {
     color: white;
+  }
+  .text-black {
+    color: var(--color-black);
   }
   .text-white {
     color: var(--color-white);
@@ -455,6 +549,12 @@
       --tw-scale-x: 75%;
       --tw-scale-y: 75%;
       --tw-scale-z: 75%;
+      scale: var(--tw-scale-x) var(--tw-scale-y);
+    }
+    .hover\:scale-110:hover {
+      --tw-scale-x: 110%;
+      --tw-scale-y: 110%;
+      --tw-scale-z: 110%;
       scale: var(--tw-scale-x) var(--tw-scale-y);
     }
     .hover\:text-\[\#80B500\]:hover {
